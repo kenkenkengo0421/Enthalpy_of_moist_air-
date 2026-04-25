@@ -1,4 +1,4 @@
-![](https://visitor-badge.laobi.icu/badge?page_id=kenkenkengo0421/Enthalpy_of_moist_air/edit/main/README.md)
+
 
 # [湿り空気のエンタルピー(MoistAirEnthalpy)]()
 
